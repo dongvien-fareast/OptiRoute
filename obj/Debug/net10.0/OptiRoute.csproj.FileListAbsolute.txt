@@ -1,0 +1,216 @@
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/OptiRoute
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/OptiRoute.deps.json
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/OptiRoute.runtimeconfig.json
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/OptiRoute.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/OptiRoute.pdb
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Base.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Controls.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.DesignerSupport.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Dialogs.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Markup.Xaml.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Markup.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Metal.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.MicroCom.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.OpenGL.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Vulkan.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Desktop.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Fonts.Inter.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.FreeDesktop.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Native.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Remote.Protocol.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Skia.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Themes.Fluent.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Win32.Automation.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Win32.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.X11.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/AvaloniaUI.DiagnosticsSupport.Avalonia.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/BruTile.XmlSerializers.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/BruTile.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/ExCSS.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/HarfBuzzSharp.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Mapsui.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Mapsui.UI.Avalonia.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Mapsui.Nts.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Mapsui.Rendering.Skia.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Mapsui.Tiling.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/MicroCom.Runtime.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Microsoft.Extensions.Logging.Abstractions.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Microsoft.IO.RecyclableMemoryStream.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/NetTopologySuite.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/NetTopologySuite.Features.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/NetTopologySuite.IO.GeoJSON4STJ.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/OsmSharp.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/OsmSharp.Data.SQLServer.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/protobuf-net.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/ShimSkiaSharp.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/SkiaSharp.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/SkiaSharp.HarfBuzz.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Svg.Custom.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Svg.Model.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Svg.Skia.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Tmds.DBus.Protocol.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/Topten.RichTextKit.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-arm64/native/av_libglesv2.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x64/native/av_libglesv2.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x86/native/av_libglesv2.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/osx/native/libAvaloniaNative.dylib
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-arm/native/libHarfBuzzSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-arm64/native/libHarfBuzzSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-loongarch64/native/libHarfBuzzSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-arm/native/libHarfBuzzSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-arm64/native/libHarfBuzzSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-loongarch64/native/libHarfBuzzSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-riscv64/native/libHarfBuzzSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-x64/native/libHarfBuzzSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-riscv64/native/libHarfBuzzSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-x64/native/libHarfBuzzSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-x86/native/libHarfBuzzSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/osx/native/libHarfBuzzSharp.dylib
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-arm64/native/libHarfBuzzSharp.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-arm64/native/libHarfBuzzSharp.pdb
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x64/native/libHarfBuzzSharp.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x64/native/libHarfBuzzSharp.pdb
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x86/native/libHarfBuzzSharp.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x86/native/libHarfBuzzSharp.pdb
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-arm/native/libSkiaSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-arm64/native/libSkiaSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-loongarch64/native/libSkiaSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-arm/native/libSkiaSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-arm64/native/libSkiaSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-loongarch64/native/libSkiaSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-riscv64/native/libSkiaSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-x64/native/libSkiaSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-riscv64/native/libSkiaSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-x64/native/libSkiaSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-x86/native/libSkiaSharp.so
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/osx/native/libSkiaSharp.dylib
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-arm64/native/libSkiaSharp.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-arm64/native/libSkiaSharp.pdb
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x64/native/libSkiaSharp.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x64/native/libSkiaSharp.pdb
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x86/native/libSkiaSharp.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x86/native/libSkiaSharp.pdb
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.csproj.AssemblyReference.cache
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/Avalonia/Resources.Inputs.cache
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/Avalonia/resources
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.GeneratedMSBuildEditorConfig.editorconfig
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.AssemblyInfoInputs.cache
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.AssemblyInfo.cs
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.csproj.CoreCompileInputs.cache
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.sourcelink.json
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.csproj.Up2Date
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/refint/OptiRoute.dll
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.pdb
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.genruntimeconfig.cache
+/home/huy/Workspace/OptiRoute/OptiRoute/obj/Debug/net10.0/ref/OptiRoute.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/OptiRoute
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/OptiRoute.deps.json
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/OptiRoute.runtimeconfig.json
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/OptiRoute.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/OptiRoute.pdb
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Base.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Controls.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.DesignerSupport.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Dialogs.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Markup.Xaml.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Markup.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Metal.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.MicroCom.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.OpenGL.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Vulkan.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Desktop.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Fonts.Inter.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.FreeDesktop.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Native.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Remote.Protocol.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Skia.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Themes.Fluent.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Win32.Automation.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.Win32.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Avalonia.X11.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/AvaloniaUI.DiagnosticsSupport.Avalonia.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/BruTile.XmlSerializers.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/BruTile.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/ExCSS.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/HarfBuzzSharp.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Mapsui.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Mapsui.UI.Avalonia.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Mapsui.Nts.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Mapsui.Rendering.Skia.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Mapsui.Tiling.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/MicroCom.Runtime.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Microsoft.Extensions.Logging.Abstractions.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Microsoft.IO.RecyclableMemoryStream.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/NetTopologySuite.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/NetTopologySuite.Features.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/NetTopologySuite.IO.GeoJSON4STJ.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/OsmSharp.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/OsmSharp.Data.SQLServer.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/protobuf-net.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/ShimSkiaSharp.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/SkiaSharp.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/SkiaSharp.HarfBuzz.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Svg.Custom.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Svg.Model.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Svg.Skia.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Tmds.DBus.Protocol.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/Topten.RichTextKit.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-arm64/native/av_libglesv2.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x64/native/av_libglesv2.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x86/native/av_libglesv2.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/osx/native/libAvaloniaNative.dylib
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-arm/native/libHarfBuzzSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-arm64/native/libHarfBuzzSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-loongarch64/native/libHarfBuzzSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-arm/native/libHarfBuzzSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-arm64/native/libHarfBuzzSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-loongarch64/native/libHarfBuzzSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-riscv64/native/libHarfBuzzSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-x64/native/libHarfBuzzSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-riscv64/native/libHarfBuzzSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-x64/native/libHarfBuzzSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-x86/native/libHarfBuzzSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/osx/native/libHarfBuzzSharp.dylib
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-arm64/native/libHarfBuzzSharp.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-arm64/native/libHarfBuzzSharp.pdb
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x64/native/libHarfBuzzSharp.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x64/native/libHarfBuzzSharp.pdb
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x86/native/libHarfBuzzSharp.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x86/native/libHarfBuzzSharp.pdb
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-arm/native/libSkiaSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-arm64/native/libSkiaSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-loongarch64/native/libSkiaSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-arm/native/libSkiaSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-arm64/native/libSkiaSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-loongarch64/native/libSkiaSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-riscv64/native/libSkiaSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-musl-x64/native/libSkiaSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-riscv64/native/libSkiaSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-x64/native/libSkiaSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/linux-x86/native/libSkiaSharp.so
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/osx/native/libSkiaSharp.dylib
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-arm64/native/libSkiaSharp.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-arm64/native/libSkiaSharp.pdb
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x64/native/libSkiaSharp.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x64/native/libSkiaSharp.pdb
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x86/native/libSkiaSharp.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/bin/Debug/net10.0/runtimes/win-x86/native/libSkiaSharp.pdb
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.csproj.AssemblyReference.cache
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/Avalonia/Resources.Inputs.cache
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/Avalonia/resources
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.GeneratedMSBuildEditorConfig.editorconfig
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.AssemblyInfoInputs.cache
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.AssemblyInfo.cs
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.csproj.CoreCompileInputs.cache
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.sourcelink.json
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.csproj.Up2Date
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/refint/OptiRoute.dll
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.pdb
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/OptiRoute.genruntimeconfig.cache
+/home/huy/Storage/C#/Specialized Project/OptiRoute/OptiRoute/obj/Debug/net10.0/ref/OptiRoute.dll
