@@ -1,5 +1,7 @@
 using System;
 using System.Collections.Generic;
+using System.Reflection;
+using System.Runtime.CompilerServices;
 using OptiRoute.Grap;
 
 public  class NearestNeightborResult
@@ -25,7 +27,37 @@ public static class NearestNeightbor
 
         while(unvisited.Count > 0)
         {
-            
+            MatchedAddressNode? bestStop = null;
+            RouteResult? bestRoute = null;
+            double bestDis = double.MaxValue;
+            foreach(var candidate in unvisited)
+            {
+                RouteResult route = AStar.FindShortestPath(graph, current.nearestNode, candidate.nearestNode);
+                if(route.Nodes.Count == 0)
+                {
+                    continue;
+                }
+
+                if(route.TotalDistanceMeters < bestDis)
+                {
+                    bestDis = route.TotalDistanceMeters;
+                    bestStop = candidate;
+                    bestRoute = route;
+                }
+            }
+
+            if(bestStop == null || bestRoute == null)
+            {
+                result.UnreachAddr.AddRange(unvisited);
+                break;
+            }
+            result.Order.Add(bestStop);
+            result.Legs.Add(bestRoute);
+            result.TotalDistanceMeters += bestDis;
+
+            unvisited.Remove(bestStop);
+            current = bestStop;
+
         }
         
         return result;
