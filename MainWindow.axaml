@@ -1,0 +1,32 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OptiRoute"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="OptiRoute.MainWindow"
+        Title="OptiRoute">
+    <Panel>
+        <local:MapView x:Name="MyMapView" ZIndex="0" />
+
+        <ToggleButton
+            x:Name="OpenSearchPanel"
+            Margin="20"
+            ZIndex="1"
+            Height="50"
+            Width="50"
+            CornerRadius="10"
+            Background="Gray"
+            Foreground="White"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            HorizontalContentAlignment="Center"
+            VerticalContentAlignment="Center"
+            IsChecked="{Binding isOpened}">
+            <PathIcon Data="M3 18H21V16H3V18ZM3 13H21V11H3V13ZM3 6V8H21V6H3Z"/>
+        </ToggleButton>
+
+        <local:SearchView x:Name="SearchPanel" IsVisible="{Binding #OpenSearchPanel.IsChecked}" />
+    </Panel>
+</Window>
+

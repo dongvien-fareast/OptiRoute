@@ -1,0 +1,53 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:mapsui="clr-namespace:Mapsui.UI.Avalonia;assembly=Mapsui.UI.Avalonia"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="OptiRoute.MapView">
+  <Panel>
+    <mapsui:MapControl x:Name="Map" ZIndex="0"/>
+
+    <Panel 
+      ZIndex="1"
+      VerticalAlignment="Bottom"
+      HorizontalAlignment="Right"
+      Margin="100">
+
+      <Grid RowDefinitions="*, *, *" RowSpacing="10">
+        <Button 
+          Grid.Row="0"
+          Height="50"
+          Width="50"
+          Background="Gray"
+          Foreground="White"
+          CornerRadius="50"
+          Click="BackToWarehouse">
+          <PathIcon Data="M12 8C9.79 8 8 9.79 8 12C8 14.21 9.79 16 12 16C14.21 16 16 14.21 16 12C16 9.79 14.21 8 12 8ZM20.94 11C20.48 6.83 17.17 3.52 13 3.06V1H11V3.06C6.83 3.52 3.52 6.83 3.06 11H1V13H3.06C3.52 17.17 6.83 20.48 11 20.94V23H13V20.94C17.17 20.48 20.48 17.17 20.94 13H23V11H20.94ZM12 19C8.13 19 5 15.87 5 12C5 8.13 8.13 5 12 5C15.87 5 19 8.13 19 12C19 15.87 15.87 19 12 19Z" />
+        </Button>
+
+        <Button 
+          Grid.Row="1"
+          Height="50"
+          Width="50"
+          Background="Gray"
+          Foreground="White"
+          CornerRadius="50"
+          Click="OnZoomInClick">
+          <PathIcon Data="M19 13H13V19H11V13H5V11H11V5H13V11H19V13Z" />
+        </Button>
+
+        <Button 
+          Grid.Row="2"
+          Height="50"
+          Width="50"
+          Background="Gray"
+          Foreground="White"
+          CornerRadius="50"
+          Click="OnZoomOutClick">
+          <PathIcon Data="M19 13H5V11H19V13Z" />
+        </Button>
+      </Grid>
+    </Panel>
+  </Panel>
+</UserControl>
