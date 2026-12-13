@@ -8,6 +8,7 @@ namespace OptiRoute;
 public partial class MapView : UserControl
 {
     private readonly MapUI mapUI = new MapUI();
+    public MapUI MapUI => mapUI;
     private double warehouseLon = 106.7009;
     private double warehouseLat = 10.7769;
     private bool hasWarehouse;

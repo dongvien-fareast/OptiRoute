@@ -1,4 +1,5 @@
 using System;
+using System.IO;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Linq;
@@ -10,6 +11,7 @@ using Avalonia.Markup.Xaml;
 using Avalonia.Media;
 using Avalonia.Rendering.Composition;
 using Avalonia.Threading;
+using Mapsui.Layers;
 using NetTopologySuite.Triangulate.Tri;
 using Tmds.DBus.Protocol;
 
@@ -42,7 +44,7 @@ public partial class SearchView : UserControl
     {
         Loaded -= LoadAllData;
 
-        string path = "/home/huy/Programming/Specialized Project/OptiRoute/Data/hcmc.osm.pbf";
+        string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Data", "hcmc.osm.pbf");
 
         loadMapTask = Task.Run(() =>
         {
@@ -102,7 +104,7 @@ public partial class SearchView : UserControl
 
         try
         {
-            var mapUI = new MapUI();
+            // var mapUI = new MapUI();
             string warehouse = GetWarehouseAddress();
             List<string> deliveryList = GetDeliveryAddresses();
             var resolvedPoints = new List<WayPoint>();
@@ -220,8 +222,8 @@ public partial class SearchView : UserControl
 
                 if (mapView != null)
                 {
-                    mapUI.AddRouteSegmentsToMap(mapView.Map, segments);
-                    mapUI.AddPinsToMap(mapView.Map, orderedPins, zoomLevel: 13);
+                    mapView.MapUI.AddRouteSegmentsToMap(mapView.Map, segments);
+                    mapView.MapUI.AddPinsToMap(mapView.Map, orderedPins, zoomLevel: 13);
                 }
             });
         }

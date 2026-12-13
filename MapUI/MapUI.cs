@@ -14,6 +14,11 @@ namespace OptiRoute;
 
 public class MapUI
 {
+    private List<(WayPoint wp, int index, int total)> allPins = new();
+    private MemoryLayer? pinLayer;
+    private double lastResolution = -1;
+    private const double ClusterPixels = 60;
+
     private double lon = 106.7009;
     private double lat = 10.7769;
     private Map map = new Map();
@@ -57,60 +62,27 @@ public class MapUI
         if (mapControl?.Map == null || results == null)
             return;
 
-        var features = new List<IFeature>();
-        int totalPins = results.Count;
+        allPins = results.Select((wp, i) => (wp, i, results.Count)).ToList();
 
-        for (int i = 0; i < totalPins; i++)
-        {
-            var result = results[i];
-            var lonLatMercator = SphericalMercator.FromLonLat(result.lon, result.lat);
-            var mPoint = new MPoint(lonLatMercator.x, lonLatMercator.y);
-            var feature = new PointFeature(mPoint);
-            feature["Label"] = result;
+        var old = mapControl.Map.Layers.FirstOrDefault(l => l.Name == "PinsLayer");
+        if (old != null) mapControl.Map.Layers.Remove(old);
 
-            Color pinColor = RouteColorGenerator.FromLegProgress(i, totalPins);
-
-            var pinStyle = new SymbolStyle
-            {
-                Fill = new Brush(pinColor),
-                Outline = new Pen(Color.White, 2),
-                SymbolScale = 1.2,
-                SymbolType = SymbolType.Ellipse
-            };
-
-            var numberStyle = CreatePinNumberStyle(i);
-
-            feature.Styles.Add(pinStyle);
-            feature.Styles.Add(numberStyle);
-            features.Add(feature);
-        }
-
-        var pinLayer = new MemoryLayer
-        {
-            Features = features,
-            Name = "PinsLayer"
-        };
-
-        var existingLayer = mapControl.Map.Layers.FirstOrDefault(l => l.Name == "PinsLayer");
-        if (existingLayer != null)
-        {
-            mapControl.Map.Layers.Remove(existingLayer);
-        }
-
+        pinLayer = new MemoryLayer { Name = "PinsLayer" };
         mapControl.Map.Layers.Add(pinLayer);
+
+        mapControl.Map.Navigator.ViewportChanged -= OnViewportChanged;
+        mapControl.Map.Navigator.ViewportChanged += OnViewportChanged;
 
         if (results.Count > 0)
         {
-            var firstPoint = results[0];
-            var firstMercator = SphericalMercator.FromLonLat(firstPoint.lon, firstPoint.lat);
-            var targetPoint = new MPoint(firstMercator.x, firstMercator.y);
-
+            var first = SphericalMercator.FromLonLat(results[0].lon, results[0].lat);
             var resolutions = mapControl.Map.Navigator.Resolutions;
             int safeZoomIndex = Math.Clamp(zoomLevel, 0, resolutions.Count - 1);
-
-            mapControl.Map.Navigator.CenterOnAndZoomTo(targetPoint, resolutions[safeZoomIndex]);
+            mapControl.Map.Navigator.CenterOnAndZoomTo(new MPoint(first.x, first.y), resolutions[safeZoomIndex]);
         }
 
+        lastResolution = -1;
+        RebuildClusters(mapControl.Map);
         mapControl.Map.Refresh();
     }
 
@@ -223,6 +195,75 @@ public class MapUI
         }
 
         mapControl.Map.Refresh();
+    }
+
+    private void OnViewportChanged(object? sender, ViewportChangedEventArgs e)
+    {
+        double res = map.Navigator.Viewport.Resolution;
+        if (Math.Abs(res - lastResolution) < 1e-6) return; // only panning, skip
+        RebuildClusters(map);
+    }
+
+    private void RebuildClusters(Map m)
+    {
+        if (pinLayer == null) return;
+
+        double res = m.Navigator.Viewport.Resolution;
+        lastResolution = res;
+        double cell = ClusterPixels * res;
+
+        var buckets = new Dictionary<(long, long), List<(MPoint p, int index, int total)>>();
+        foreach (var (wp, index, total) in allPins)
+        {
+            var merc = SphericalMercator.FromLonLat(wp.lon, wp.lat);
+            var key = ((long)Math.Floor(merc.x / cell), (long)Math.Floor(merc.y / cell));
+            if (!buckets.TryGetValue(key, out var list))
+                buckets[key] = list = new();
+            list.Add((new MPoint(merc.x, merc.y), index, total));
+        }
+
+        var features = new List<IFeature>();
+        foreach (var group in buckets.Values)
+        {
+            if (group.Count == 1)
+            {
+                var (p, i, total) = group[0];
+                var f = new PointFeature(p);
+                f.Styles.Add(new SymbolStyle
+                {
+                    Fill = new Brush(RouteColorGenerator.FromLegProgress(i, total)),
+                    Outline = new Pen(Color.White, 2),
+                    SymbolScale = 1.2,
+                    SymbolType = SymbolType.Ellipse
+                });
+                f.Styles.Add(CreatePinNumberStyle(i));
+                features.Add(f);
+            }
+            else
+            {
+                var center = new MPoint(group.Average(g => g.p.X), group.Average(g => g.p.Y));
+                var f = new PointFeature(center);
+                f.Styles.Add(new SymbolStyle
+                {
+                    Fill = new Brush(new Color(0, 122, 255)),
+                    Outline = new Pen(Color.White, 3),
+                    SymbolScale = 1.2 + Math.Min(group.Count, 20) * 0.04,
+                    SymbolType = SymbolType.Ellipse
+                });
+                f.Styles.Add(CreateClusterLabel(group.Count));
+                features.Add(f);
+            }
+        }
+
+        pinLayer.Features = features;
+        pinLayer.DataHasChanged();
+    }
+
+    private static LabelStyle CreateClusterLabel(int count)
+    {
+        var style = CreatePinNumberStyle(count);
+        style.Text = count.ToString();
+        return style;
     }
 
     private static LabelStyle CreatePinNumberStyle(int pinNumber)
